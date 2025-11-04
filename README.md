@@ -2,6 +2,10 @@
 
 An unofficial, local MCP (Model Context Protocol) server that provides simplified access to Finix payment processing functionality.
 
+<a href="https://glama.ai/mcp/servers/@bquigley1/finix-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@bquigley1/finix-mcp/badge" alt="Finix Server MCP server" />
+</a>
+
 ⚠️ **This is an unofficial, community-built MCP server. It is not affiliated with or endorsed by Finix.**
 
 ## Features
